@@ -2,11 +2,11 @@
 <level>
   <owner>wolskp</owner>
   <repo>supertonic-harmonic-all-1-5-4</repo>
-  <version>v1.0.0</version>
-  <next number="1" owner="stolbitsa" repo="subdominant"/>
+  <version>v1.0.1</version>
+  <next number="1" owner="wolskp" repo="supertonic-harmonic-4-intervals"/>
   <readme>
-    <ru>9e9e224126d6eafafad680df13e4ebe1485c905c997b451d33bdd12204aa6a64</ru>
-    <en>01811a545197cb43ee07fbae9fa7c125a235592c95a3040c3fd5534c91be43b2</en>
+    <ru>bd275ab33bfe714db295540dd27f308d0f5791e3bfab42c242379b708fa88e99</ru>
+    <en>d9177bee2f800eed492dbfed1c41cb5434b8a8cff13017039de8352f819de2ba</en>
   </readme>
   <license>b1b99f5538d1fd3702219bff50c665196dfa42f6ee755c37fe41a6178d6bc6e5</license>
   <exercise number="1">
